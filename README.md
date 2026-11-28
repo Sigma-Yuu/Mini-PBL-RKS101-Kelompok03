@@ -3,7 +3,7 @@ PROPOSAL MINI PBL RKS
 
 # Proposal Mini PBL - Kelompok 3
 **Mata Kuliah:** Algoritma dan Pemrograman (RKS101)
-**Topik Pilihan:** (Public WiFi Decision)
+**Topik Pilihan:** (Public WiFi Decision | Password habit Advisor)
 
 ## Pembagian Tugas & Log Aktivitas
 
