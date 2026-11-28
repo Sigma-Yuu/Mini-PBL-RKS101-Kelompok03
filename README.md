@@ -7,7 +7,7 @@ PROPOSAL MINI PBL RKS
 
 ## Pembagian Tugas & Log Aktivitas
 
-- **[Tanggal Hari Ini] - Lintang:** Membuat repository 
+- **[29-11-Minggu] - Lintang:** Membuat repository 
 - **[Tanggal Hari Ini] - :(nama )** (proses yang sudah dikerjakan)
 - **[Tanggal Hari Ini] - :(nama)** (proses yang sudah dikerjakan)
 - **[Tanggal Hari Ini] - :(nama)** (proses yang sudah dikerjakan)
